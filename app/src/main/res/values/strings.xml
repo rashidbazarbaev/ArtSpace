@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Art Space</string>
+
+    <string name="shishkin_picture">Утро в сосновом лесу</string>
+    <string name="shishkin">Константин Аполлонович Савицкий (1889)</string>
+    <string name="desc_shishkin">Картина Савицкого</string>
+
+    <string name="brylov_picture">Итальянский полдень</string>
+    <string name="brylov">Карл Брюллов (1823)</string>
+    <string name="desc_brylov">Картина Брюлова</string>
+
+    <string name="dali_picture">Постоянство времени</string>
+    <string name="dali">Сальвадор Дали (1931)</string>
+    <string name="desc_dali">Картина Дали</string>
+    
+    <string name="borov_picture">Портрет Марии Лопухиной</string>
+    <string name="borov"> Владимир Боровиковский (1797)</string>
+    <string name="desc_borov">Картина Боровиковского</string>
+</resources>
